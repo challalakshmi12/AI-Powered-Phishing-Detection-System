@@ -1,0 +1,4 @@
+Model,Best_params,CV_accuracy_%,Test_accuracy_%,Paper_accuracy_%
+GBM,"{'learning_rate': 0.2, 'max_depth': 5, 'n_estimators': 300}",97.38,97.2,94.21
+XGB,"{'learning_rate': 0.2, 'max_depth': 6, 'n_estimators': 300}",97.31,97.06,97.78
+LGBM,"{'learning_rate': 0.1, 'n_estimators': 300, 'num_leaves': 31}",97.42,97.01,97.29

@@ -1,0 +1,4 @@
+Model,Paper_%,A_keep_duplicates_%,B_remove_duplicates_%,Drop_points
+GBM,94.21,94.35,94.01,-0.34
+LGBM,97.29,96.69,95.15,-1.55
+XGB,97.78,97.11,95.07,-2.05

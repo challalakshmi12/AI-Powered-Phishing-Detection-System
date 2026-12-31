@@ -1,0 +1,4 @@
+Model,My_accuracy_%,Paper_accuracy_%,Train_time_s,Predict_time_s
+GBM,94.35,94.21,0.567,0.0064
+XGB,97.06,97.78,0.489,0.0132
+LGBM,96.56,97.29,0.19,0.0126

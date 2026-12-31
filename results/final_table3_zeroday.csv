@@ -1,0 +1,6 @@
+Model,Random control,Unseen cluster,Drop_points
+GBM,93.48,86.32,-7.16
+LGBM,96.11,81.06,-15.05
+RF,95.5,79.82,-15.67
+Stacking,96.12,81.99,-14.13
+XGB,95.85,80.06,-15.79

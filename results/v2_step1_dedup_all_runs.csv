@@ -1,0 +1,61 @@
+Setting,Seed,Model,Accuracy,F1,Test_rows_with_copy_in_train_%
+A: keep duplicates (paper's way),0,GBM,94.03,94.022,64.858
+A: keep duplicates (paper's way),0,XGB,96.879,96.876,64.858
+A: keep duplicates (paper's way),0,LGBM,96.291,96.289,64.858
+A: keep duplicates (paper's way),1,GBM,93.442,93.421,64.722
+A: keep duplicates (paper's way),1,XGB,97.06,97.058,64.722
+A: keep duplicates (paper's way),1,LGBM,96.834,96.831,64.722
+A: keep duplicates (paper's way),2,GBM,94.075,94.072,65.491
+A: keep duplicates (paper's way),2,XGB,97.286,97.284,65.491
+A: keep duplicates (paper's way),2,LGBM,96.517,96.517,65.491
+A: keep duplicates (paper's way),3,GBM,93.713,93.702,66.531
+A: keep duplicates (paper's way),3,XGB,97.377,97.376,66.531
+A: keep duplicates (paper's way),3,LGBM,96.653,96.652,66.531
+A: keep duplicates (paper's way),4,GBM,94.799,94.796,67.119
+A: keep duplicates (paper's way),4,XGB,97.332,97.332,67.119
+A: keep duplicates (paper's way),4,LGBM,97.105,97.105,67.119
+A: keep duplicates (paper's way),5,GBM,95.251,95.251,67.797
+A: keep duplicates (paper's way),5,XGB,97.06,97.058,67.797
+A: keep duplicates (paper's way),5,LGBM,96.879,96.879,67.797
+A: keep duplicates (paper's way),6,GBM,95.025,95.022,67.164
+A: keep duplicates (paper's way),6,XGB,96.563,96.562,67.164
+A: keep duplicates (paper's way),6,LGBM,96.201,96.202,67.164
+A: keep duplicates (paper's way),7,GBM,94.844,94.837,64.45
+A: keep duplicates (paper's way),7,XGB,97.693,97.692,64.45
+A: keep duplicates (paper's way),7,LGBM,97.151,97.15,64.45
+A: keep duplicates (paper's way),8,GBM,94.166,94.147,64.722
+A: keep duplicates (paper's way),8,XGB,97.151,97.148,64.722
+A: keep duplicates (paper's way),8,LGBM,96.789,96.785,64.722
+A: keep duplicates (paper's way),9,GBM,94.12,94.122,64.315
+A: keep duplicates (paper's way),9,XGB,96.744,96.744,64.315
+A: keep duplicates (paper's way),9,LGBM,96.517,96.519,64.315
+B: remove duplicates (leak-safe),0,GBM,95.299,95.302,1.282
+B: remove duplicates (leak-safe),0,XGB,95.385,95.386,1.282
+B: remove duplicates (leak-safe),0,LGBM,96.239,96.239,1.282
+B: remove duplicates (leak-safe),1,GBM,94.444,94.446,1.624
+B: remove duplicates (leak-safe),1,XGB,95.214,95.215,1.624
+B: remove duplicates (leak-safe),1,LGBM,94.872,94.873,1.624
+B: remove duplicates (leak-safe),2,GBM,93.077,93.078,1.88
+B: remove duplicates (leak-safe),2,XGB,94.701,94.701,1.88
+B: remove duplicates (leak-safe),2,LGBM,94.359,94.358,1.88
+B: remove duplicates (leak-safe),3,GBM,94.615,94.617,2.051
+B: remove duplicates (leak-safe),3,XGB,95.47,95.471,2.051
+B: remove duplicates (leak-safe),3,LGBM,95.556,95.557,2.051
+B: remove duplicates (leak-safe),4,GBM,93.162,93.166,1.795
+B: remove duplicates (leak-safe),4,XGB,95.214,95.214,1.795
+B: remove duplicates (leak-safe),4,LGBM,94.872,94.872,1.795
+B: remove duplicates (leak-safe),5,GBM,94.103,94.104,1.795
+B: remove duplicates (leak-safe),5,XGB,94.872,94.873,1.795
+B: remove duplicates (leak-safe),5,LGBM,94.872,94.872,1.795
+B: remove duplicates (leak-safe),6,GBM,92.906,92.906,1.88
+B: remove duplicates (leak-safe),6,XGB,95.043,95.043,1.88
+B: remove duplicates (leak-safe),6,LGBM,94.786,94.786,1.88
+B: remove duplicates (leak-safe),7,GBM,94.615,94.616,1.709
+B: remove duplicates (leak-safe),7,XGB,96.068,96.07,1.709
+B: remove duplicates (leak-safe),7,LGBM,96.068,96.069,1.709
+B: remove duplicates (leak-safe),8,GBM,93.248,93.249,2.137
+B: remove duplicates (leak-safe),8,XGB,93.846,93.846,2.137
+B: remove duplicates (leak-safe),8,LGBM,94.359,94.359,2.137
+B: remove duplicates (leak-safe),9,GBM,94.615,94.615,1.795
+B: remove duplicates (leak-safe),9,XGB,94.872,94.872,1.795
+B: remove duplicates (leak-safe),9,LGBM,95.47,95.47,1.795
